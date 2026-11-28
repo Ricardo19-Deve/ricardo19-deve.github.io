@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/27",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/28",
   "items": [
     {
-      "id": "2026-11-27:1835:nature",
-      "year": 1835,
-      "title": "Sodomy",
-      "url": "https://en.wikipedia.org/wiki/Sodomy",
-      "topic": "nature"
+      "id": "2026-11-28:1811:culture",
+      "year": 1811,
+      "title": "Ludwig van Beethoven",
+      "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "topic": "culture"
     }
   ]
 }
