@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/29",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/30",
   "items": [
     {
-      "id": "2026-11-29:1961:nature",
-      "year": 1961,
-      "title": "Chimpanzee",
-      "url": "https://en.wikipedia.org/wiki/Chimpanzee",
-      "topic": "nature"
+      "id": "2026-11-30:1979:culture",
+      "year": 1979,
+      "title": "Rock opera",
+      "url": "https://en.wikipedia.org/wiki/Rock_opera",
+      "topic": "culture"
     }
   ]
 }
