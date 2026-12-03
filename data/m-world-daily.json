@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/02",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/03",
   "items": [
     {
-      "id": "2026-12-02:1942:history",
-      "year": 1942,
-      "title": "Nuclear chain reaction",
-      "url": "https://en.wikipedia.org/wiki/Nuclear_chain_reaction",
-      "topic": "history"
+      "id": "2026-12-03:1999:science",
+      "year": 1999,
+      "title": "Mars",
+      "url": "https://en.wikipedia.org/wiki/Mars",
+      "topic": "science"
     }
   ]
 }
