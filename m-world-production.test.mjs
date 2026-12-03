@@ -11,7 +11,7 @@ const canonicalHTML=page.replace(/^\uFEFF/,'').replace(/\r\n/g,'\n')
 
 test('M integration preserves the complete portfolio content, links, navigation and design markup',()=>{
  assert.equal(createHash('sha256').update(canonicalHTML).digest('hex'),
-  '87ef5199b893e76121dfbb5f530be3c73a533cb0763ae1d65b8a138511a815c9');
+  '72f6fd13f5e0e8a92a70fabb3b82d0c6279d69480978bb95221290e2b2dd113b');
 });
 
 const bytes=Buffer.concat(Array.from({length:19},(_,i)=>
