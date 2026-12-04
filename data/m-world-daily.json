@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/03",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/04",
   "items": [
     {
-      "id": "2026-12-03:1999:science",
-      "year": 1999,
-      "title": "Mars",
-      "url": "https://en.wikipedia.org/wiki/Mars",
-      "topic": "science"
+      "id": "2026-12-04:1674:exploration",
+      "year": 1674,
+      "title": "Jacques Marquette",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Marquette",
+      "topic": "exploration"
     }
   ]
 }
