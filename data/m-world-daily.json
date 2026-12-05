@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/04",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/05",
   "items": [
     {
-      "id": "2026-12-04:1674:exploration",
-      "year": 1674,
-      "title": "Jacques Marquette",
-      "url": "https://en.wikipedia.org/wiki/Jacques_Marquette",
+      "id": "2026-12-05:1914:exploration",
+      "year": 1914,
+      "title": "Imperial Trans-Antarctic Expedition",
+      "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
       "topic": "exploration"
     }
   ]
