@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/07",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/08",
   "items": [
     {
-      "id": "2026-12-07:2015:science",
-      "year": 2015,
-      "title": "JAXA",
-      "url": "https://en.wikipedia.org/wiki/JAXA",
+      "id": "2026-12-08:2010:science",
+      "year": 2010,
+      "title": "IKAROS",
+      "url": "https://en.wikipedia.org/wiki/IKAROS",
       "topic": "science"
     }
   ]
