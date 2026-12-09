@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/08",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/09",
   "items": [
     {
-      "id": "2026-12-08:2010:science",
-      "year": 2010,
-      "title": "IKAROS",
-      "url": "https://en.wikipedia.org/wiki/IKAROS",
+      "id": "2026-12-09:1968:science",
+      "year": 1968,
+      "title": "Douglas Engelbart",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
       "topic": "science"
     }
   ]
