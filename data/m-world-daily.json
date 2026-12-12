@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/11",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/12",
   "items": [
     {
-      "id": "2026-12-11:1972:science",
-      "year": 1972,
-      "title": "Moon",
-      "url": "https://en.wikipedia.org/wiki/Moon",
+      "id": "2026-12-12:2012:science",
+      "year": 2012,
+      "title": "Kwangmyŏngsŏng-3 Unit 2",
+      "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2",
       "topic": "science"
     }
   ]
