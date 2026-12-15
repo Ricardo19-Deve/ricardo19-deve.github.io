@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/13",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/15",
   "items": [
     {
-      "id": "2026-12-13:1577:exploration",
-      "year": 1577,
-      "title": "Francis Drake's circumnavigation",
-      "url": "https://en.wikipedia.org/wiki/Francis_Drake's_circumnavigation",
-      "topic": "exploration"
+      "id": "2026-12-15:1939:culture",
+      "year": 1939,
+      "title": "Epic film",
+      "url": "https://en.wikipedia.org/wiki/Epic_film",
+      "topic": "culture"
     }
   ]
 }
