@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/17",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/18",
   "items": [
     {
-      "id": "2026-12-17:1790:culture",
-      "year": 1790,
-      "title": "Aztec sun stone",
-      "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone",
-      "topic": "culture"
+      "id": "2026-12-18:1966:science",
+      "year": 1966,
+      "title": "Moons of Saturn",
+      "url": "https://en.wikipedia.org/wiki/Moons_of_Saturn",
+      "topic": "science"
     }
   ]
 }
