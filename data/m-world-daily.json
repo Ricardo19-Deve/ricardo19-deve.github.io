@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/22",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/23",
   "items": [
     {
-      "id": "2026-12-22:1988:nature",
-      "year": 1988,
-      "title": "Environmentalism",
-      "url": "https://en.wikipedia.org/wiki/Environmentalism",
-      "topic": "nature"
+      "id": "2026-12-23:1815:culture",
+      "year": 1815,
+      "title": "Emma (novel)",
+      "url": "https://en.wikipedia.org/wiki/Emma_(novel)",
+      "topic": "culture"
     }
   ]
 }
