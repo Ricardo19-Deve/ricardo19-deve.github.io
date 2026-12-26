@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/25",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/26",
   "items": [
     {
-      "id": "2026-12-25:2009:exploration",
-      "year": 2009,
-      "title": "Northwest Airlines Flight 253",
-      "url": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
-      "topic": "exploration"
+      "id": "2026-12-26:1723:culture",
+      "year": 1723,
+      "title": "Johann Sebastian Bach",
+      "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+      "topic": "culture"
     }
   ]
 }
