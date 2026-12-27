@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/26",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/27",
   "items": [
     {
-      "id": "2026-12-26:1723:culture",
-      "year": 1723,
-      "title": "Johann Sebastian Bach",
-      "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+      "id": "2026-12-27:1932:culture",
+      "year": 1932,
+      "title": "Radio City Music Hall",
+      "url": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall",
       "topic": "culture"
     }
   ]
