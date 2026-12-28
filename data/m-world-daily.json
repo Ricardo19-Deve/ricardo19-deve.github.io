@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/27",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/28",
   "items": [
     {
-      "id": "2026-12-27:1932:culture",
-      "year": 1932,
-      "title": "Radio City Music Hall",
-      "url": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall",
-      "topic": "culture"
+      "id": "2026-12-28:1907:nature",
+      "year": 1907,
+      "title": "Huia",
+      "url": "https://en.wikipedia.org/wiki/Huia",
+      "topic": "nature"
     }
   ]
 }
