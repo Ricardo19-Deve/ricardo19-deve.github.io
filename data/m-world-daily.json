@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "Wikipedia — On this day",
-  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/31",
+  "sourceUrl": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/01/01",
   "items": [
     {
-      "id": "2026-12-31:1972:exploration",
-      "year": 1972,
-      "title": "1972 Puerto Rico DC-7 crash",
-      "url": "https://en.wikipedia.org/wiki/1972_Puerto_Rico_DC-7_crash",
-      "topic": "exploration"
+      "id": "2027-01-01:2019:science",
+      "year": 2019,
+      "title": "New Horizons",
+      "url": "https://en.wikipedia.org/wiki/New_Horizons",
+      "topic": "science"
     }
   ]
 }
